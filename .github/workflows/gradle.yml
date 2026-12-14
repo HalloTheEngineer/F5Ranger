@@ -3,12 +3,9 @@ name: Build and Release F5Ranger
 on:
   push:
     branches:
-      - "main"
+      - "26.3"
     tags:
       - "v*"
-  pull_request:
-    branches:
-      - "main"
   workflow_dispatch:
 
 permissions:
@@ -19,5 +16,5 @@ jobs:
     uses: HalloTheEngineer/F5Ranger/.github/workflows/release.yml@main
     with:
       java-version: "25"
-      make-latest: true
+      make-latest: false
     secrets: inherit

@@ -3,7 +3,7 @@
 ## Branch model
 
 - `main` targets the newest Minecraft version.
-- Version branches (`1.16.5` … `26.2`) target their Minecraft line. They are cut from the last commit before the next Minecraft bump and receive fixes via backports.
+- Version branches (`1.16.5` … `26.3`) target their Minecraft line. They are cut from the last commit before the next Minecraft bump and receive fixes via backports.
 - Version branches are kept until they are no longer supported; tags and releases remain after a branch is removed.
 
 ## Versioning
@@ -11,6 +11,7 @@
 - `mod_version=MAJOR.MINOR.PATCH+<minecraft_version>` in `gradle.properties`.
 - Each Minecraft line has its own SemVer line.
 - A release is the annotated tag `v<mod_version>` (for example `v1.1.1+26.3`).
+- A new Minecraft line starts at the newest mod version; tag the port commit directly, because `scripts/release.sh` requires a version change.
 
 ## Making a release
 
